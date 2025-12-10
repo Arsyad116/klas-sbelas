@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Konversi Suhu</string>
+    <string-array name="units">
+        <item>Celsius</item>
+        <item>Fahrenheit</item>
+        <item>Reamur</item>
+        <item>Kelvin</item>
+    </string-array>
+</resources>
